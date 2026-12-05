@@ -1,0 +1,81 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.accountsiq.com/pricing
+sources:
+- https://www.accountsiq.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Core
+published: true
+note: 'Plan cards all show ''From POA per month'' with no numbers; the only numeric price on the page
+  is in the FAQ: ''Plans start from €275 per month for Core''. Currency toggle GBP/EUR shown.'
+plan_count: 4
+currency: EUR
+plans:
+- name: Core
+  price_text: From POA per month
+  period: month
+  included_quota: Accounts Receivable, Accounts Payable, VAT with MTD, Bank Feeds with Auto Reconciliation,
+    1 Entity, 2 Users, E-Payments, Multi-Currency Transactions, Three-Level GL Coding, Two-Dimensional
+    BI Analysis, Journal Manager, Budgeting, Reporting & Dashboards
+- name: Growth
+  price_text: From POA per month
+  period: month
+  included_quota: Personal Account Manager, Purchase/Sales Order Processing, Unlimited approval steps,
+    Fixed Asset Register, Excel and Power BI Connector, BI Analysis up to Four Dimensions, Sandbox Database,
+    API Access | Self-Integrate with AIQ
+- name: Scale
+  price_text: From POA
+  period: month
+  included_quota: BI Analysis up to Six Dimensions, Custom Integration, Non-Financial Metrics, API Access
+    | AIQ-Managed Integration, advanced reporting and higher transaction capacity
+- name: Core (FAQ stated starting price)
+  price_text: €275 per month
+  price: 275
+  currency: EUR
+  period: month
+  included_quota: Core plan
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units: []
+  plans:
+  - name: Core
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Growth
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Scale
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Core (FAQ stated starting price)
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - month
